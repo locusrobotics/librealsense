@@ -128,7 +128,7 @@ void calibration_model::update(ux_window& window, std::string& error_message)
         ImGui::SetCursorPosY(ImGui::GetCursorPosY() + 5);
 
         ImGui::SetCursorPosX(w / 2 - 260 / 2);
-        if (ImGui::Button(u8"\uF07C Load...", ImVec2(70, 30)))
+        if (ImGui::Button("\xef\x81\xbc" " Load...", ImVec2(70, 30)))
         {
             try
             {
@@ -180,7 +180,7 @@ void calibration_model::update(ux_window& window, std::string& error_message)
             RsImGui::CustomTooltip("%s", "Load calibration from file");
         }
         ImGui::SameLine();
-        if (ImGui::Button(u8"\uF0C7 Save As...", ImVec2(100, 30)))
+        if (ImGui::Button("\xef\x83\x87" " Save As...", ImVec2(100, 30)))
         {
             try
             {
@@ -238,7 +238,7 @@ void calibration_model::update(ux_window& window, std::string& error_message)
         ImGui::SameLine();
         if (_accept)
         {
-            if (ImGui::Button(u8"\uF275 Restore Factory", ImVec2(115, 30)))
+            if (ImGui::Button("\xef\x89\xb5" " Restore Factory", ImVec2(115, 30)))
             {
                 try
                 {
@@ -272,7 +272,7 @@ void calibration_model::update(ux_window& window, std::string& error_message)
             ImGui::PushStyleColor(ImGuiCol_Text, grey);
             ImGui::PushStyleColor(ImGuiCol_TextSelectedBg, grey);
 
-            ImGui::Button(u8"\uF275 Restore Factory", ImVec2(115, 30));
+            ImGui::Button("\xef\x89\xb5" " Restore Factory", ImVec2(115, 30));
             if (ImGui::IsItemHovered())
             {
                 RsImGui::CustomTooltip("%s", "Write selected calibration table to the device. For advanced users");
@@ -381,7 +381,7 @@ void calibration_model::update(ux_window& window, std::string& error_message)
         auto streams = dev.query_sensors()[0].get_active_streams();
         if (_accept && streams.size())
         {
-            if (ImGui::Button(u8"\uF2DB  Write Table", ImVec2(120, 25)))
+            if (ImGui::Button("\xef\x8b\x9b" "  Write Table", ImVec2(120, 25)))
             {
                 try
                 {
@@ -412,7 +412,7 @@ void calibration_model::update(ux_window& window, std::string& error_message)
             ImGui::PushStyleColor(ImGuiCol_Text, grey);
             ImGui::PushStyleColor(ImGuiCol_TextSelectedBg, grey);
 
-            ImGui::Button(u8"\uF2DB  Write Table", ImVec2(120, 25));
+            ImGui::Button("\xef\x8b\x9b" "  Write Table", ImVec2(120, 25));
             if (ImGui::IsItemHovered())
             {
                 RsImGui::CustomTooltip("%s", "Write selected calibration table to the device. For advanced users");
