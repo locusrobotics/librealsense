@@ -20,7 +20,7 @@ bool* draw_edit_button(const char* id, T val, std::string*& val_str)
     ImGui::SetCursorPosX(268);
     if (!edit_mode[id])
     {
-        std::string edit_id = rsutils::string::from() << u8"\uf044##" << id;
+        std::string edit_id = rsutils::string::from() << "\xef\x81\x84" "##" << id;
         ImGui::PushStyleColor(ImGuiCol_Text,  { 0.8f, 0.8f, 0.8f, 1.f });
         ImGui::PushStyleColor(ImGuiCol_TextSelectedBg, { 0.8f, 0.8f, 0.8f, 1.f } );
         ImGui::PushStyleColor(ImGuiCol_ButtonHovered, { 1.f,1.f,1.f,0.f });
@@ -38,7 +38,7 @@ bool* draw_edit_button(const char* id, T val, std::string*& val_str)
     }
     else
     {
-        std::string edit_id = rsutils::string::from() << u8"\uf044##" << id;
+        std::string edit_id = rsutils::string::from() << "\xef\x81\x84" "##" << id;
         ImGui::PushStyleColor(ImGuiCol_Text,  { 0.8f, 0.8f, 1.f, 1.f });
         ImGui::PushStyleColor(ImGuiCol_TextSelectedBg,  { 0.8f, 0.8f, 1.f, 1.f });
         ImGui::PushStyleColor(ImGuiCol_ButtonHovered, { 1.f,1.f,1.f,0.f });

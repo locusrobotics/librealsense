@@ -513,7 +513,7 @@ namespace rs2
             _splash_tex.show({ 0.f,0.f,float(_width),float(_height) }, opacity);
         }
 
-        std::string hourglass = u8"\uf251";
+        std::string hourglass = "\xef\x89\x91";
         static rsutils::time::periodic_timer every_200ms(std::chrono::milliseconds(200));
         bool do_200ms = every_200ms;
         if (_query_devices && do_200ms)
@@ -523,7 +523,7 @@ namespace rs2
 
             if (!_missing_device)
             {
-                _dev_stat_message = u8"\uf287 RealSense device detected.";
+                _dev_stat_message = "\xef\x8a\x87" " RealSense device detected.";
                 _query_devices = false;
             }
         }
@@ -810,7 +810,7 @@ namespace rs2
         _first_frame = true;
         _app_ready = false;
         _splash_timer.reset();
-        _dev_stat_message = u8"\uf287 Please connect Intel RealSense device!";
+        _dev_stat_message = "\xef\x8a\x87" " Please connect Intel RealSense device!";
 
         {
             std::lock_guard<std::mutex> lock(_on_load_message_mtx);
