@@ -191,7 +191,7 @@ namespace rs2
         bool glsl_available = false;
         bool modal_notification_on = false; // a notification which was expanded
 
-        press_button_model grid_object_button{ u8"\uf1cb", u8"\uf1cb",  "Configure Grid", "Configure Grid", false };
+        press_button_model grid_object_button{ "\xef\x87\x8b", "\xef\x87\x8b",  "Configure Grid", "Configure Grid", false };
 
         viewer_model(context &ctx_, bool disable_log_to_console = false );
 

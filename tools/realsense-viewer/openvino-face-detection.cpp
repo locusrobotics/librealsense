@@ -330,7 +330,7 @@ private:
                 }
                 objects.emplace_back(
                     face->get_id(),
-                    rsutils::string::from() << (face->is_male() ? u8"\uF183" : u8"\uF182") << "  " << face->get_age(),
+                    rsutils::string::from() << (face->is_male() ? "\xef\x86\x83" : "\xef\x86\x82") << "  " << face->get_age(),
                     normalized_color_bbox,
                     normalized_depth_bbox,
                     face->get_depth()

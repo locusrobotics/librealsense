@@ -1968,7 +1968,7 @@ namespace rs2
                 ImGui::PushStyleColor(ImGuiCol_Text, update_state != RS2_CALIB_STATE_TARE_INPUT_ADVANCED ? light_grey : light_blue);
                 ImGui::PushStyleColor(ImGuiCol_TextSelectedBg, update_state != RS2_CALIB_STATE_TARE_INPUT_ADVANCED ? light_grey : light_blue);
 
-                if (ImGui::Button(u8"\uf0d7"))
+                if (ImGui::Button("\xef\x83\x97"))
                 {
                     if (update_state == RS2_CALIB_STATE_TARE_INPUT_ADVANCED)
                         update_state = RS2_CALIB_STATE_TARE_INPUT;
